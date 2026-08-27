@@ -1,0 +1,3 @@
+- insert:
+    - id: task-summary
+      name: dsh-task-summary

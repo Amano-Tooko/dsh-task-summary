@@ -1,0 +1,43 @@
+{
+  "name": "dsh-task-summary",
+  "version": "0.1.0",
+  "description": "Task overview memo (iPhone-memo style) for DSH: AI-writable task board in better-sidebar",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "task",
+    "summary",
+    "todo",
+    "task-board",
+    "better-sidebar"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}
