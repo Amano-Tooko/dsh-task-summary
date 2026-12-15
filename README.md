@@ -25,7 +25,7 @@ dsh plugin --profile web add dsh-task-summary
 ### 本地开发安装
 
 ```powershell
-dsh plugin --profile web add link:C:\Users\Solanine\dsh-plugins\dsh-task-summary
+dsh plugin --profile web add link:<你的插件目录>/dsh-task-summary
 ```
 
 ## 使用
